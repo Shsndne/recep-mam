@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recep</title>
+  <link rel="icon" href="asset/turkey.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #3971B8;       
+      --primary-dark: #2C5A9B;        
+      --light-color: #FBFCFE;       
+      --accent-light: #F6E6A5;        
+      --accent-green: #C8D69B;       
+      --dark-color: #343B1B;          
+      --shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Comfortaa', cursive;
+      line-height: 1.6;
+      background-color: var(--light-color);
+      color: var(--dark-color);
+    }
+    
+    h1, h2, h3, h4 {
+      font-family: 'Poppins', sans-serif;
+    }
+    
+    /* Hero Section */
+    .hero {
+      background-image: url('asset/bg1.png');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      min-height: 400px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      box-shadow: inset 0 0 0 1000px rgba(251, 252, 238, 0.9);
+    }
+    
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+      color: var(--dark-color);
+      text-shadow: 2px 2px 0px var(--accent-light);
+    }
+    
+    .hero p {
+      font-size: 1.5rem;
+      margin-bottom: 2rem;
+      color: var(--dark-color);
+      max-width: 600px;
+    }
+    
+    .search-box {
+      display: flex;
+      width: 100%;
+      max-width: 500px;
+    }
+    
+    .search-box input {
+      flex: 1;
+      padding: 15px 20px;
+      border: 3px solid var(--primary-color);
+      border-radius: 30px 0 0 30px;
+      font-size: 1rem;
+      outline: none;
+      font-family: inherit;
+      background-color: var(--light-color);
+    }
+    
+    .search-box button {
+      padding: 15px 25px;
+      border: none;
+      border-radius: 0 30px 30px 0;
+      background-color: var(--primary-color);
+      color: var(--light-color);
+      cursor: pointer;
+      font-size: 1rem;
+      transition: all 0.3s;
+      font-family: inherit;
+    }
+    
+    .search-box button:hover {
+      background-color: var(--primary-dark);
+    }
+    
+    /* Category Filter */
+    .category-filter {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      padding: 1rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      background-color: var(--accent-green);
+    }
+    
+    .category-btn {
+      padding: 8px 16px;
+      border: 2px solid var(--primary-color);
+      border-radius: 20px;
+      background-color: var(--light-color);
+      color: var(--primary-color);
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: all 0.3s;
+      font-family: inherit;
+    }
+    
+    .category-btn:hover, .category-btn.active {
+      background-color: var(--primary-color);
+      color: var(--light-color);
+    }
+    
+    /* Menu Section */
+    .menu-section {
+      padding: 1rem;
+      background-color: var(--light-color);
+    }
+    
+    .menu-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .menu-card {
+      background-color: var(--light-color);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: all 0.3s;
+      border: 3px solid var(--primary-color);
+      cursor: pointer;
+    }
+    
+    .menu-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    
+    .menu-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-bottom: 3px solid var(--primary-color);
+    }
+    
+    .menu-content {
+      padding: 1.5rem;
+    }
+    
+    .menu-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+      color: var(--primary-dark);
+    }
+    
+    .menu-card p {
+      color: var(--dark-color);
+      margin-bottom: 1rem;
+    }
+    
+    .menu-price {
+      font-weight: bold;
+      color: var(--primary-color);
+      font-size: 1.2rem;
+      display: block;
+    }
+    
+    /* Recipe Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.7);
+      z-index: 1000;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .modal-content {
+      background-color: var(--light-color);
+      padding: 2rem;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 600px;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+      border: 3px solid var(--primary-color);
+    }
+    
+    .close-modal {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--dark-color);
+    }
+    
+    .close-modal:hover {
+      color: var(--primary-color);
+    }
+    
+    .recipe-image {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+      border: 3px solid var(--primary-color);
+    }
+    
+    .recipe-title {
+      color: var(--primary-dark);
+      margin-bottom: 1rem;
+      font-size: 1.8rem;
+    }
+    
+    .recipe-meta {
+      display: flex;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+      color: var(--dark-color);
+    }
+    
+    .recipe-section {
+      margin-bottom: 1.5rem;
+    }
+    
+    .recipe-section h4 {
+      color: var(--primary-dark);
+      margin-bottom: 0.8rem;
+      font-size: 1.3rem;
+    }
+    
+    .recipe-section ul, .recipe-section ol {
+      padding-left: 1.5rem;
+    }
+    
+    .recipe-section li {
+      margin-bottom: 0.5rem;
+      color: var(--dark-color);
+    }
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+      
+      .hero p {
+        font-size: 1.2rem;
+      }
+      
+      .search-box {
+        flex-direction: column;
+      }
+      
+      .search-box input {
+        border-radius: 30px;
+        margin-bottom: 10px;
+      }
+      
+      .search-box button {
+        border-radius: 30px;
+        width: 100%;
+      }
+      
+      .menu-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Temukan Resep Makanan Favoritmu</h1>
+    <p>Cari dan temukan berbagai resep lezat untuk memasak di rumah</p>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Cari resep...">
+      <button id="searchButton"><i class="fas fa-search"></i> Cari</button>
+    </div>
+  </section>
+
+  <!-- Category Filter -->
+  <div class="category-filter" id="categoryFilter">
+    <button class="category-btn active" data-category="all">Semua</button>
+    <button class="category-btn" data-category="nasi">Nasi</button>
+    <button class="category-btn" data-category="mie">Mie</button>
+    <button class="category-btn" data-category="ayam">Ayam</button>
+    <button class="category-btn" data-category="pasta">Pasta</button>
+    <button class="category-btn" data-category="minuman">Minuman</button>
+    <button class="category-btn" data-category="dessert">Dessert</button>
+  </div>
+
+  <!-- Menu Section -->
+  <section class="menu-section">
+    <div class="menu-container" id="menuContainer">
+      <!-- Menu items will be loaded here -->
+    </div>
+  </section>
+
+  <!-- Recipe Modal -->
+  <div id="recipeModal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <img id="modalImage" src="" alt="" class="recipe-image">
+      <h2 id="modalTitle" class="recipe-title"></h2>
+      <div class="recipe-meta">
+        <span id="modalPrice"></span>
+        <span id="modalWeek"></span>
+        <span id="modalCategory"></span>
+      </div>
+      <div class="recipe-section">
+        <h4>Deskripsi</h4>
+        <p id="modalDesc"></p>
+      </div>
+      <div class="recipe-section">
+        <h4>Bahan-bahan</h4>
+        <ul id="modalIngredients"></ul>
+      </div>
+      <div class="recipe-section">
+        <h4>Cara Membuat</h4>
+        <ol id="modalSteps"></ol>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    // Fetch recipe data from JSON file
+    function fetchRecipes() {
+      return $.ajax({
+        url: 'recipes.json',
+        method: 'GET',
+        dataType: 'json'
+      }).fail(function(error) {
+        console.error('Error:', error);
+        // Fallback data if JSON fails to load
+        return [
+          {
+            "id": 1,
+            "name": "Nasi Goreng Spesial",
+            "week": 1,
+            "price": 35000,
+            "desc": "Nasi goreng dengan campuran daging ayam, udang, dan sayuran segar",
+            "image": "asset/1.png",
+            "category": "nasi",
+            "ingredients": [
+              "2 piring nasi putih",
+              "100 gram daging ayam, potong kecil",
+              "50 gram udang kupas",
+              "2 butir telur",
+              "3 siung bawang putih, cincang halus",
+              "5 siung bawang merah, iris tipis",
+              "1 batang daun bawang, iris",
+              "2 sdm kecap manis",
+              "1 sdt garam",
+              "1/2 sdt merica",
+              "2 sdm minyak goreng"
+            ],
+            "steps": [
+              "Panaskan minyak dalam wajan, tumis bawang putih dan bawang merah hingga harum",
+              "Masukkan ayam, masak hingga berubah warna",
+              "Tambahkan udang, masak hingga berubah warna",
+              "Dorong bahan ke pinggir wajan, masukkan telur dan orak-arik",
+              "Masukkan nasi, aduk rata",
+              "Tambahkan kecap manis, garam, dan merica, aduk rata",
+              "Masukkan daun bawang, aduk sebentar",
+              "Sajikan panas dengan pelengkap"
+            ]
+          },
+          {
+            "id": 2,
+            "name": "Mie Ayam Jamur",
+            "week": 1,
+            "price": 30000,
+            "desc": "Mie ayam dengan jamur shitake dan pangsit goreng yang renyah",
+            "image": "asset/2.png",
+            "category": "mie",
+            "ingredients": [
+              "200 gram mie telur basah",
+              "100 gram daging ayam cincang",
+              "5 buah jamur shitake, iris tipis",
+              "2 siung bawang putih, cincang",
+              "1 batang daun bawang, iris",
+              "2 sdm kecap asin",
+              "1 sdt minyak wijen",
+              "1 sdt garam",
+              "1/2 sdt merica",
+              "4 buah pangsit goreng",
+              "Sawi hijau secukupnya"
+            ],
+            "steps": [
+              "Rebus mie hingga matang, tiriskan",
+              "Tumis bawang putih hingga harum, masukkan ayam cincang",
+              "Setelah ayam berubah warna, masukkan jamur shitake",
+              "Tambahkan kecap asin, minyak wijen, garam, dan merica",
+              "Masukkan daun bawang, aduk sebentar",
+              "Rebus sawi hijau sebentar",
+              "Sajikan mie dengan topping ayam jamur, sawi, dan pangsit goreng"
+            ]
+          },
+          {
+            "id": 3,
+            "name": "Ayam Geprek Keju",
+            "week": 2,
+            "price": 40000,
+            "desc": "Ayam crispy dengan sambal geprek dan lelehan keju mozzarella",
+            "image": "asset/3.png",
+            "category": "ayam",
+            "ingredients": [
+              "2 potong ayam bagian dada",
+              "100 gram tepung terigu",
+              "50 gram tepung maizena",
+              "1 butir telur",
+              "1 sdt bawang putih bubuk",
+              "1/2 sdt merica",
+              "1 sdt garam",
+              "50 gram keju mozzarella",
+              "5 buah cabai rawit",
+              "2 siung bawang putih",
+              "1 sdt garam",
+              "1 sdt gula"
+            ],
+            "steps": [
+              "Lumuri ayam dengan bawang putih bubuk, merica, dan garam, diamkan 15 menit",
+              "Campur tepung terigu dan maizena",
+              "Celupkan ayam ke telur kocok, lalu balur dengan tepung",
+              "Goreng ayam dalam minyak panas hingga kuning keemasan, tiriskan",
+              "Ulek cabai, bawang putih, garam dan gula",
+              "Geprek ayam di atas sambal",
+              "Taburi dengan keju mozzarella parut",
+              "Panggang sebentar hingga keju meleleh"
+            ]
+          },
+          {
+            "id": 4,
+            "name": "Sate Ayam Madura",
+            "week": 2,
+            "price": 25000,
+            "desc": "Sate ayam khas Madura dengan bumbu kacang dan lontong",
+            "image": "asset/4.png",
+            "category": "ayam",
+            "ingredients": [
+              "300 gram daging ayam fillet, potong dadu",
+              "Bambu tusuk sate",
+              "3 sdm kacang tanah goreng",
+              "2 siung bawang putih",
+              "3 buah cabai merah",
+              "2 sdm kecap manis",
+              "1 sdt garam",
+              "1 sdt gula merah",
+              "1/2 sdt merica",
+              "100 ml air"
+            ],
+            "steps": [
+              "Tusuk daging ayam dengan tusuk sate, masing-masing 3-4 potong",
+              "Haluskan kacang, bawang putih, cabai, garam, gula dan merica",
+              "Tumis bumbu halus hingga harum, tambahkan air dan kecap",
+              "Masak hingga mengental, sisihkan sebagian untuk bumbu oles",
+              "Panggang sate sambil diolesi bumbu hingga matang",
+              "Sajikan dengan sisa bumbu kacang dan lontong"
+            ]
+          },
+          {
+            "id": 5,
+            "name": "Es Cendol Durian",
+            "week": 3,
+            "price": 20000,
+            "desc": "Minuman segar cendol dengan tambahan durian asli",
+            "image": "asset/5.png",
+            "category": "minuman",
+            "ingredients": [
+              "100 gram tepung beras",
+              "50 gram tepung hunkwe",
+              "500 ml air",
+              "1/2 sdt garam",
+              "Pewarna hijau secukupnya",
+              "100 gram daging durian",
+              "500 ml santan",
+              "100 gram gula merah, sisir",
+              "Es batu secukupnya"
+            ],
+            "steps": [
+              "Campur tepung beras, tepung hunkwe, air dan garam, aduk rata",
+              "Bagi adonan, beri pewarna hijau",
+              "Rebus air dalam panci, tekan adonan melalui saringan di atas air mendidih",
+              "Masak cendol hingga mengapung, angkat dan rendam dalam air dingin",
+              "Rebus santan dengan sedikit garam hingga mendidih, dinginkan",
+              "Tata cendol, durian, gula merah dan es batu dalam mangkuk",
+              "Siram dengan santan, sajikan dingin"
+            ]
+          },
+          {
+            "id": 6,
+            "name": "Spaghetti Carbonara",
+            "week": 3,
+            "price": 45000,
+            "desc": "Pasta dengan saus krim, keju parmesan, dan smoked beef",
+            "image": "asset/6.png",
+            "category": "pasta",
+            "ingredients": [
+              "250 gram spaghetti",
+              "100 gram smoked beef, iris tipis",
+              "2 siung bawang putih, cincang",
+              "200 ml krim kental",
+              "50 gram keju parmesan, parut",
+              "2 butir kuning telur",
+              "1/2 sdt garam",
+              "1/2 sdt merica",
+              "1 sdm minyak zaitun",
+              "Parsley untuk garnish"
+            ],
+            "steps": [
+              "Rebus spaghetti sesuai petunjuk kemasan, tiriskan",
+              "Panaskan minyak zaitun, tumis bawang putih hingga harum",
+              "Masukkan smoked beef, tumis sebentar",
+              "Kecilkan api, tambahkan krim kental, aduk rata",
+              "Campur kuning telur dengan keju parmesan, garam dan merica",
+              "Matikan api, masukkan spaghetti ke dalam wajan",
+              "Tambahkan campuran telur dan keju, aduk cepat",
+              "Sajikan dengan taburan parsley"
+            ]
+          },
+          {
+            "id": 7,
+            "name": "Nasi Kuning Komplit",
+            "week": 4,
+            "price": 30000,
+            "desc": "Nasi kuning dengan lauk lengkap ala nasi tumpeng",
+            "image": "asset/7.png",
+            "category": "nasi",
+            "ingredients": [
+              "2 cup beras",
+              "400 ml santan",
+              "1 sdm kunyit bubuk",
+              "2 lembar daun salam",
+              "2 lembar daun jeruk",
+              "1 batang serai, memarkan",
+              "1 sdt garam",
+              "Telur dadar, ayam goreng, tempe orek, perkedel, sambal goreng ati sebagai pelengkap"
+            ],
+            "steps": [
+              "Cuci beras hingga bersih, tiriskan",
+              "Campur santan dengan kunyit, daun salam, daun jeruk, serai dan garam",
+              "Masak beras dengan campuran santan hingga matang",
+              "Sajikan nasi kuning dengan berbagai lauk pelengkap"
+            ]
+          },
+          {
+            "id": 8,
+            "name": "Panna Cota",
+            "week": 4,
+            "price": 35000,
+            "desc": "Dessert Italia yang lembut dengan saus buah beri",
+            "image": "asset/8.png",
+            "category": "dessert",
+            "ingredients": [
+              "500 ml krim kental",
+              "100 ml susu",
+              "100 gram gula",
+              "2 sdt vanilla extract",
+              "3 sdt gelatin",
+              "3 sdm air dingin",
+              "200 gram buah beri campur",
+              "2 sdm gula untuk saus"
+            ],
+            "steps": [
+              "Rendam gelatin dalam air dingin, diamkan 5 menit",
+              "Panaskan krim, susu dan gula hingga gula larut (jangan sampai mendidih)",
+              "Angkat dari api, tambahkan vanilla dan gelatin, aduk hingga gelatin larut",
+              "Tuang ke dalam cetakan, dinginkan di kulkas minimal 4 jam",
+              "Untuk saus, masak buah beri dengan gula hingga menjadi saus",
+              "Sajikan panna cotta dengan saus buah beri"
+            ]
+          }
+        ];
+      });
+    }
+
+    // Fungsi untuk menampilkan menu
+    function displayMenu(menuItems = [], category = 'all') {
+      const $container = $('#menuContainer');
+      $container.empty();
+      
+      // Filter by category if not 'all'
+      let filteredItems = menuItems;
+      if (category !== 'all') {
+        filteredItems = menuItems.filter(item => item.category === category);
+      }
+      
+      if (filteredItems.length === 0) {
+        $container.html(`
+          <div style="grid-column: 1/-1; text-align: center; padding: 2rem;">
+            <i class="fas fa-search" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+            <p style="font-size: 1.2rem;">Tidak ada resep yang ditemukan</p>
+          </div>
+        `);
+        return;
+      }
+      
+      $.each(filteredItems, function(index, item) {
+        const $menuItem = $(`
+          <div class="menu-card">
+            <img src="${item.image}" alt="${item.name}" loading="lazy">
+            <div class="menu-content">
+              <h3>${item.name}</h3>
+              <p>${item.desc}</p>
+              <span class="menu-price">Rp ${item.price.toLocaleString('id-ID')}</span>
+            </div>
+          </div>
+        `);
+        
+        $menuItem.on('click', function() {
+          openRecipeModal(item);
+        });
+        
+        $container.append($menuItem);
+      });
+    }
+
+    // Fungsi pencarian
+    function searchRecipe() {
+      const keyword = $('#searchInput').val().toLowerCase();
+      const activeCategory = $('.category-btn.active').data('category');
+      
+      fetchRecipes().then(function(recipes) {
+        let filtered = recipes;
+        
+        // Filter by active category first
+        if (activeCategory !== 'all') {
+          filtered = filtered.filter(item => item.category === activeCategory);
+        }
+        
+        // Then filter by keyword if exists
+        if (keyword) {
+          filtered = filtered.filter(item => 
+            item.name.toLowerCase().includes(keyword) || 
+            item.desc.toLowerCase().includes(keyword) ||
+            item.category.toLowerCase().includes(keyword)
+          );
+        }
+        
+        displayMenu(filtered, activeCategory);
+      });
+    }
+
+    // Fungsi modal resep
+    function openRecipeModal(recipe) {
+      $('#modalImage').attr({
+        src: recipe.image,
+        alt: recipe.name
+      });
+      $('#modalTitle').text(recipe.name);
+      $('#modalPrice').text(`Rp ${recipe.price.toLocaleString('id-ID')}`);
+      $('#modalWeek').text(`Minggu ke-${recipe.week}`);
+      $('#modalCategory').text(recipe.category);
+      $('#modalDesc').text(recipe.desc);
+      
+      const $ingredientsList = $('#modalIngredients').empty();
+      $.each(recipe.ingredients, function(index, ingredient) {
+        $ingredientsList.append($('<li>').text(ingredient));
+      });
+      
+      const $stepsList = $('#modalSteps').empty();
+      $.each(recipe.steps, function(index, step) {
+        $stepsList.append($('<li>').text(step));
+      });
+      
+      $('#recipeModal').css('display', 'flex');
+    }
+
+    function closeModal() {
+      $('#recipeModal').hide();
+    }
+
+    // Inisialisasi saat halaman dimuat
+    $(document).ready(function() {
+      // Add event listeners to category buttons
+      $('.category-btn').on('click', function() {
+        // Remove active class from all buttons
+        $('.category-btn').removeClass('active');
+        // Add active class to clicked button
+        $(this).addClass('active');
+        
+        // Get the category
+        const category = $(this).data('category');
+        
+        // Filter and display recipes
+        fetchRecipes().then(function(recipes) {
+          displayMenu(recipes, category);
+        });
+      });
+      
+      // Search button click event
+      $('#searchButton').on('click', searchRecipe);
+      
+      // Search on Enter key press
+      $('#searchInput').on('keypress', function(e) {
+        if (e.key === 'Enter') {
+          searchRecipe();
+        }
+      });
+      
+      // Close modal when clicking X
+      $('.close-modal').on('click', closeModal);
+      
+      // Close modal when clicking outside
+      $(window).on('click', function(event) {
+        if (event.target === $('#recipeModal')[0]) {
+          closeModal();
+        }
+      });
+      
+      // Load initial recipes
+      fetchRecipes().then(function(recipes) {
+        displayMenu(recipes);
+      });
+    });
+  </script>
+</body>
+</html>

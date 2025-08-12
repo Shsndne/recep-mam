@@ -1,0 +1,521 @@
+[
+  {
+    "id": 1,
+    "name": "Nasi Goreng Spesial",
+    "week": 1,
+    "price": 35000,
+    "desc": "Nasi goreng dengan campuran daging ayam, udang, dan sayuran segar",
+    "image": "asset/1.png",
+    "category": "nasi",
+    "ingredients": [
+      "2 piring nasi putih",
+      "100 gram daging ayam, potong kecil",
+      "50 gram udang kupas",
+      "2 butir telur",
+      "3 siung bawang putih, cincang halus",
+      "5 siung bawang merah, iris tipis",
+      "1 batang daun bawang, iris",
+      "2 sdm kecap manis",
+      "1 sdt garam",
+      "1/2 sdt merica",
+      "2 sdm minyak goreng"
+    ],
+    "steps": [
+      "Panaskan minyak dalam wajan, tumis bawang putih dan bawang merah hingga harum",
+      "Masukkan ayam, masak hingga berubah warna",
+      "Tambahkan udang, masak hingga berubah warna",
+      "Dorong bahan ke pinggir wajan, masukkan telur dan orak-arik",
+      "Masukkan nasi, aduk rata",
+      "Tambahkan kecap manis, garam, dan merica, aduk rata",
+      "Masukkan daun bawang, aduk sebentar",
+      "Sajikan panas dengan pelengkap"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Mie Ayam Jamur",
+    "week": 1,
+    "price": 30000,
+    "desc": "Mie ayam dengan jamur shitake dan pangsit goreng yang renyah",
+    "image": "asset/2.png",
+    "category": "mie",
+    "ingredients": [
+      "200 gram mie telur basah",
+      "100 gram daging ayam cincang",
+      "5 buah jamur shitake, iris tipis",
+      "2 siung bawang putih, cincang",
+      "1 batang daun bawang, iris",
+      "2 sdm kecap asin",
+      "1 sdt minyak wijen",
+      "1 sdt garam",
+      "1/2 sdt merica",
+      "4 buah pangsit goreng",
+      "Sawi hijau secukupnya"
+    ],
+    "steps": [
+      "Rebus mie hingga matang, tiriskan",
+      "Tumis bawang putih hingga harum, masukkan ayam cincang",
+      "Setelah ayam berubah warna, masukkan jamur shitake",
+      "Tambahkan kecap asin, minyak wijen, garam, dan merica",
+      "Masukkan daun bawang, aduk sebentar",
+      "Rebus sawi hijau sebentar",
+      "Sajikan mie dengan topping ayam jamur, sawi, dan pangsit goreng"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Ayam Geprek Keju",
+    "week": 2,
+    "price": 40000,
+    "desc": "Ayam crispy dengan sambal geprek dan lelehan keju mozzarella",
+    "image": "asset/3.png",
+    "category": "ayam",
+    "ingredients": [
+      "2 potong ayam bagian dada",
+      "100 gram tepung terigu",
+      "50 gram tepung maizena",
+      "1 butir telur",
+      "1 sdt bawang putih bubuk",
+      "1/2 sdt merica",
+      "1 sdt garam",
+      "50 gram keju mozzarella",
+      "5 buah cabai rawit",
+      "2 siung bawang putih",
+      "1 sdt garam",
+      "1 sdt gula"
+    ],
+    "steps": [
+      "Lumuri ayam dengan bawang putih bubuk, merica, dan garam, diamkan 15 menit",
+      "Campur tepung terigu dan maizena",
+      "Celupkan ayam ke telur kocok, lalu balur dengan tepung",
+      "Goreng ayam dalam minyak panas hingga kuning keemasan, tiriskan",
+      "Ulek cabai, bawang putih, garam dan gula",
+      "Geprek ayam di atas sambal",
+      "Taburi dengan keju mozzarella parut",
+      "Panggang sebentar hingga keju meleleh"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Sate Ayam Madura",
+    "week": 2,
+    "price": 25000,
+    "desc": "Sate ayam khas Madura dengan bumbu kacang dan lontong",
+    "image": "asset/4.png",
+    "category": "ayam",
+    "ingredients": [
+      "300 gram daging ayam fillet, potong dadu",
+      "Bambu tusuk sate",
+      "3 sdm kacang tanah goreng",
+      "2 siung bawang putih",
+      "3 buah cabai merah",
+      "2 sdm kecap manis",
+      "1 sdt garam",
+      "1 sdt gula merah",
+      "1/2 sdt merica",
+      "100 ml air"
+    ],
+    "steps": [
+      "Tusuk daging ayam dengan tusuk sate, masing-masing 3-4 potong",
+      "Haluskan kacang, bawang putih, cabai, garam, gula dan merica",
+      "Tumis bumbu halus hingga harum, tambahkan air dan kecap",
+      "Masak hingga mengental, sisihkan sebagian untuk bumbu oles",
+      "Panggang sate sambil diolesi bumbu hingga matang",
+      "Sajikan dengan sisa bumbu kacang dan lontong"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Es Cendol Durian",
+    "week": 3,
+    "price": 20000,
+    "desc": "Minuman segar cendol dengan tambahan durian asli",
+    "image": "asset/5.png",
+    "category": "minuman",
+    "ingredients": [
+      "100 gram tepung beras",
+      "50 gram tepung hunkwe",
+      "500 ml air",
+      "1/2 sdt garam",
+      "Pewarna hijau secukupnya",
+      "100 gram daging durian",
+      "500 ml santan",
+      "100 gram gula merah, sisir",
+      "Es batu secukupnya"
+    ],
+    "steps": [
+      "Campur tepung beras, tepung hunkwe, air dan garam, aduk rata",
+      "Bagi adonan, beri pewarna hijau",
+      "Rebus air dalam panci, tekan adonan melalui saringan di atas air mendidih",
+      "Masak cendol hingga mengapung, angkat dan rendam dalam air dingin",
+      "Rebus santan dengan sedikit garam hingga mendidih, dinginkan",
+      "Tata cendol, durian, gula merah dan es batu dalam mangkuk",
+      "Siram dengan santan, sajikan dingin"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Spaghetti Carbonara",
+    "week": 3,
+    "price": 45000,
+    "desc": "Pasta dengan saus krim, keju parmesan, dan smoked beef",
+    "image": "asset/6.png",
+    "category": "pasta",
+    "ingredients": [
+      "250 gram spaghetti",
+      "100 gram smoked beef, iris tipis",
+      "2 siung bawang putih, cincang",
+      "200 ml krim kental",
+      "50 gram keju parmesan, parut",
+      "2 butir kuning telur",
+      "1/2 sdt garam",
+      "1/2 sdt merica",
+      "1 sdm minyak zaitun",
+      "Parsley untuk garnish"
+    ],
+    "steps": [
+      "Rebus spaghetti sesuai petunjuk kemasan, tiriskan",
+      "Panaskan minyak zaitun, tumis bawang putih hingga harum",
+      "Masukkan smoked beef, tumis sebentar",
+      "Kecilkan api, tambahkan krim kental, aduk rata",
+      "Campur kuning telur dengan keju parmesan, garam dan merica",
+      "Matikan api, masukkan spaghetti ke dalam wajan",
+      "Tambahkan campuran telur dan keju, aduk cepat",
+      "Sajikan dengan taburan parsley"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Nasi Ayam Katsu",
+    "week": 4,
+    "price": 38000,
+    "desc": "Nasi putih dengan ayam katsu crispy disajikan dengan saus khusus dan salad",
+    "image": "asset/9.png",
+    "category": "nasi",
+    "ingredients": [
+      "1 cup nasi putih",
+      "1 potong ayam fillet",
+      "1/2 cup tepung roti",
+      "1 butir telur",
+      "2 sdm tepung terigu",
+      "1 sdt garam",
+      "1/2 sdt merica",
+      "Saus katsu secukupnya",
+      "Selada secukupnya"
+    ],
+    "steps": [
+      "Lumuri ayam dengan garam dan merica",
+      "Balur ayam dengan tepung terigu, celup ke telur, lalu tepung roti",
+      "Goreng hingga golden brown",
+      "Potong melintang",
+      "Sajikan di atas nasi dengan saus dan salad"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Beef Stroganoff",
+    "week": 4,
+    "price": 55000,
+    "desc": "Daging sapi tender dengan saus krim jamur yang kaya rasa",
+    "image": "asset/10.png",
+    "category": "pasta",
+    "ingredients": [
+      "300 gram daging sapi iris tipis",
+      "1 buah bawang bombay",
+      "200 gram jamur kancing",
+      "200 ml krim kental",
+      "2 sdm saus tomat",
+      "1 sdm mustard",
+      "1 sdt paprika bubuk",
+      "Garam dan merica secukupnya"
+    ],
+    "steps": [
+      "Tumis bawang bombay hingga harum",
+      "Masukkan daging, masak hingga berubah warna",
+      "Tambahkan jamur, masak hingga layu",
+      "Masukkan saus tomat, mustard, dan paprika",
+      "Tuang krim, masak dengan api kecil hingga mengental",
+      "Bumbui dengan garam dan merica"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Chicken Alfredo Pasta",
+    "week": 5,
+    "price": 45000,
+    "desc": "Pasta dengan saus krim keju parmesan dan potongan ayam",
+    "image": "asset/11.png",
+    "category": "pasta",
+    "ingredients": [
+      "250 gram fettuccine",
+      "200 gram dada ayam potong dadu",
+      "200 ml heavy cream",
+      "100 gram keju parmesan",
+      "3 siung bawang putih",
+      "2 sdm mentega",
+      "Garam dan merica secukupnya"
+    ],
+    "steps": [
+      "Rebus pasta hingga al dente",
+      "Tumis bawang putih dengan mentega",
+      "Masak ayam hingga matang",
+      "Tuang heavy cream, masak hingga mendidih",
+      "Tambahkan keju parmesan, aduk hingga meleleh",
+      "Campur dengan pasta, bumbui dengan garam dan merica"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Chicken Cordon Bleu",
+    "week": 5,
+    "price": 50000,
+    "desc": "Ayam gulung berisi ham dan keju, dilapisi tepung roti yang crispy",
+    "image": "asset/12.png",
+    "category": "ayam",
+    "ingredients": [
+      "2 potong ayam fillet",
+      "4 slice keju swiss",
+      "4 slice ham",
+      "1 cup tepung roti",
+      "2 butir telur",
+      "1/2 cup tepung terigu",
+      "Garam dan merica secukupnya"
+    ],
+    "steps": [
+      "Pipihkan ayam",
+      "Letakkan ham dan keju di atasnya, gulung",
+      "Balur dengan tepung, telur, lalu tepung roti",
+      "Goreng hingga golden brown",
+      "Panggang 10 menit untuk memastikan keju meleleh"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Grilled Balsamic Rosemary Chicken",
+    "week": 6,
+    "price": 42000,
+    "desc": "Ayam panggang dengan bumbu balsamic dan rosemary yang harum",
+    "image": "asset/13.png",
+    "category": "western",
+    "ingredients": [
+      "2 potong ayam paha atas",
+      "3 sdm balsamic vinegar",
+      "2 sdm madu",
+      "2 siung bawang putih cincang",
+      "1 sdt rosemary segar",
+      "Garam dan merica secukupnya"
+    ],
+    "steps": [
+      "Campur semua bahan marinasi",
+      "Rendam ayam minimal 2 jam",
+      "Panggang dengan suhu 200°C selama 25 menit",
+      "Olesi dengan sisa marinasi selama memanggang"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Nasi Padang",
+    "week": 6,
+    "price": 35000,
+    "desc": "Nasi putih dengan berbagai lauk khas Padang",
+    "image": "asset/14.png",
+    "category": "nasi",
+    "ingredients": [
+      "Nasi putih",
+      "Rendang daging",
+      "Gulai tunjang",
+      "Sambal lado",
+      "Daun singkong rebus",
+      "Perkedel kentang"
+    ],
+    "steps": [
+      "Siapkan nasi putih pulen",
+      "Tata lauk-pauk di piring saji",
+      "Sajikan dengan sambal dan lalapan"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Nasi Kebuli",
+    "week": 7,
+    "price": 40000,
+    "desc": "Nasi gurih dengan rempah khas Timur Tengah dan daging kambing",
+    "image": "asset/15.png",
+    "category": "nasi",
+    "ingredients": [
+      "2 cup beras basmati",
+      "300 gram daging kambing",
+      "500 ml santan",
+      "1 sdm bumbu kebuli",
+      "2 siung bawang bombay",
+      "3 siung bawang putih",
+      "Kismis dan almond untuk taburan"
+    ],
+    "steps": [
+      "Tumis bawang hingga harum",
+      "Masukkan daging, masak hingga empuk",
+      "Tambahkan beras, santan dan bumbu",
+      "Masak hingga matang",
+      "Taburi dengan kismis dan almond"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Nasi Bakar",
+    "week": 7,
+    "price": 32000,
+    "desc": "Nasi dibungkus daun pisang dengan isian ayam suwir pedas",
+    "image": "asset/16.png",
+    "category": "nasi",
+    "ingredients": [
+      "2 cup nasi putih",
+      "200 gram ayam suwir",
+      "5 siung bawang merah",
+      "3 siung bawang putih",
+      "5 buah cabai merah",
+      "Daun pisang untuk membungkus"
+    ],
+    "steps": [
+      "Tumis bumbu halus hingga harum",
+      "Masukkan ayam suwir, masak hingga matang",
+      "Campur dengan nasi",
+      "Bungkus dengan daun pisang",
+      "Panggang hingga daun pisang kecoklatan"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Spaghetti Bolognese",
+    "week": 8,
+    "price": 45000,
+    "desc": "Pasta dengan saus daging cincang dan tomat yang kental",
+    "image": "asset/17.png",
+    "category": "pasta",
+    "ingredients": [
+      "250 gram spaghetti",
+      "200 gram daging cincang",
+      "1 kaleng tomat cincang",
+      "1 buah wortel cincang",
+      "1 batang seledri cincang",
+      "2 siung bawang putih",
+      "1 sdt oregano",
+      "Garam dan merica secukupnya"
+    ],
+    "steps": [
+      "Rebus pasta hingga al dente",
+      "Tumis bawang putih, wortel dan seledri",
+      "Masukkan daging, masak hingga matang",
+      "Tambahkan tomat dan bumbu, masak hingga kental",
+      "Sajikan dengan taburan keju parmesan"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Sup Jagung",
+    "week": 8,
+    "price": 25000,
+    "desc": "Sup krim jagung dengan potongan ayam dan wortel",
+    "image": "asset/19.png",
+    "category": "pasta",
+    "ingredients": [
+      "1 kaleng jagung manis",
+      "100 gram dada ayam potong dadu",
+      "1 buah wortel potong dadu",
+      "1 butir telur kocok",
+      "1 sdm tepung maizena",
+      "500 ml kaldu ayam",
+      "Daun bawang untuk taburan"
+    ],
+    "steps": [
+      "Rebus kaldu ayam hingga mendidih",
+      "Masukkan ayam dan wortel, masak hingga matang",
+      "Tambahkan jagung",
+      "Kentalkan dengan larutan maizena",
+      "Tuang telur sambil diaduk",
+      "Taburi dengan daun bawang"
+    ]
+  },
+    {
+    "id": 19,
+    "name": "Es Kuwut",
+    "week": 10,
+    "price": 18000,
+    "desc": "Minuman segar khas dengan campuran kelapa muda, melon, dan sirup cocopandan",
+    "image": "asset/20.png",
+    "category": "minuman",
+    "ingredients": [
+      "100 gram kelapa muda, kerok",
+      "100 gram melon, potong dadu",
+      "2 sdm sirup cocopandan",
+      "1 sdm selasih",
+      "Es batu secukupnya",
+      "100 ml susu evaporasi",
+      "1 sdm gula cair"
+    ],
+    "steps": [
+      "Siapkan gelas saji",
+      "Masukkan kelapa muda dan melon",
+      "Tambahkan es batu",
+      "Tuang sirup cocopandan dan gula cair",
+      "Tambahkan selasih",
+      "Siram dengan susu evaporasi",
+      "Sajikan dingin"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Mille Feuille Raspberry",
+    "week": 10,
+    "price": 45000,
+    "desc": "Kue lapis Prancis yang renyah dengan krim vanilla dan raspberry segar",
+    "image": "asset/21.png",
+    "category": "dessert",
+    "ingredients": [
+      "6 lembar puff pastry",
+      "250 ml krim kental",
+      "100 gram gula halus",
+      "1 sdt ekstrak vanilla",
+      "150 gram raspberry segar",
+      "50 gram selai raspberry",
+      "Gula bubuk untuk taburan"
+    ],
+    "steps": [
+      "Panggang puff pastry hingga matang dan renyah, dinginkan",
+      "Kocok krim kental dengan gula halus dan vanilla hingga kaku",
+      "Oleskan selai raspberry di atas lapisan puff pastry pertama",
+      "Tambahkan lapisan krim vanilla",
+      "Tata raspberry segar di atas krim",
+      "Ulangi lapisan hingga 3 tingkat",
+      "Taburi dengan gula bubuk sebelum disajikan"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Macaroon",
+    "week": 11,
+    "price": 35000,
+    "desc": "Kue kering Prancis yang lembut dengan berbagai varian rasa",
+    "image": "asset/22.png",
+    "category": "dessert",
+    "ingredients": [
+      "100 gram almond powder",
+      "100 gram gula halus",
+      "2 butir putih telur",
+      "50 gram gula pasir",
+      "1/4 sdt cream of tartar",
+      "Pewarna makanan secukupnya",
+      "100 gram buttercream atau ganache untuk isian"
+    ],
+    "steps": [
+      "Ayak almond powder dan gula halus",
+      "Kocok putih telur dengan cream of tartar hingga berbusa",
+      "Tambahkan gula pasir sedikit demi sedikit, kocok hingga kaku",
+      "Masukkan pewarna makanan",
+      "Lipat campuran almond powder secara perlahan",
+      "Piping adonan di atas loyang berlapis kertas roti",
+      "Diamkan 30 menit hingga membentuk kulit",
+      "Panggang dengan suhu 150°C selama 15 menit",
+      "Dinginkan dan beri isian buttercream atau ganache"
+    ]
+  }
+]
